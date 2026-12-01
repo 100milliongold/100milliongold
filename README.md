@@ -47,7 +47,7 @@ Kubernetes ML·GPU 플랫폼 엔지니어. 폐쇄망 GPU 클러스터를 구축�
 ### 자격증
 
 - **CKA**: Certified Kubernetes Administrator (2025)
-- **NCA-AIIO**: NVIDIA-Certified Associate: AI Infrastructure and Operations
+- **NCA-AIIO**: NVIDIA-Certified Associate: AI Infrastructure and Operations (2026)
 
 ### 링크
 
